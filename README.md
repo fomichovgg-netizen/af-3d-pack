@@ -1,2 +1,28 @@
-# af-3d-pack
-3D production pack: geometry, UV, PBR materials, lighting, native rendering, animation and objective QA.
+# AF 3D Pack
+
+Metric geometry, UV, PBR, lighting, animation and verification.
+
+Моделирование, текстуры, свет, Unreal/Blender и проверка.
+
+## Download / Скачать
+
+[**Complete pack ZIP**](af-3d-pack.zip) · 20 source files · [SHA-256](SHA256SUMS)
+
+Give the repository URL to ChatGPT, Codex or Claude, and ask it to open
+[AI-START.md](AI-START.md). The archive contains the full folder structure,
+documentation, skills, configuration examples and tests where applicable.
+
+Передайте ИИ ссылку на репозиторий: он прочитает [AI-START.md](AI-START.md),
+скачает архив при наличии доступа к файлам, проверит его и подготовит
+установку совместимых навыков. Возможности конкретного клиента могут отличаться.
+
+## Portable skills inside the archive
+
+- `skill/af-3d-production/SKILL.md`
+
+## Important
+
+This is a portable toolkit, not automatic model training or a promise to launch
+unlimited agents. Running third-party software, publishing, sending messages,
+using paid models or changing an existing environment requires authorization.
+No licensed third-party binaries, proprietary assets, account settings, client files or secrets are included. A separate license has not yet been selected.
