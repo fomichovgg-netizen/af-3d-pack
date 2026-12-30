@@ -6,7 +6,7 @@ Metric geometry, UV, PBR, lighting, animation and verification.
 
 ## Download / Скачать
 
-[**Complete pack ZIP**](af-3d-pack.zip) · 21 source files · [SHA-256](SHA256SUMS)
+[**Complete pack ZIP**](af-3d-pack.zip) · 22 source files · [SHA-256](SHA256SUMS)
 
 Give the repository URL to ChatGPT, Codex or Claude, and ask it to open
 [AI-START.md](AI-START.md). The archive contains the full folder structure,
